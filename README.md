@@ -119,11 +119,6 @@ Cryptography/
 │   ├── encryption.py       # AES-GCM & RSA encryption
 │   ├── passstrength.py     # Password strength analysis
 │   └── pass_proc.py        # bcrypt password hashing
-├── venv/
-│   └── Sample_files/       # Sample files for testing
-│       ├── sample.txt
-│       ├── sample1.txt
-│       └── sample_ch.txt
 └── README.md
 ```
 
@@ -174,13 +169,6 @@ Install with:
 pip install -r requirements.txt
 ```
 
-## 🧪 Sample Files
-
-The `venv/Sample_files/` directory contains test files:
-- `sample.txt` - Original file
-- `sample1.txt` - Identical copy (integrity check passes)
-- `sample_ch.txt` - Modified version (integrity check fails)
-
 ## 📝 Usage Examples (Programmatic)
 
 ```python
@@ -218,7 +206,7 @@ hashed = has_pass("MyStr0ng!Pass")
 
 ## 📄 License
 
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+This project is opensource and can be used for educational purposes.
 
 ## ⚠️ Disclaimer
 
